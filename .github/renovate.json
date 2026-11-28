@@ -24,6 +24,11 @@
       "groupName": "TypeScript and ESLint"
     },
     {
+      "description": "Skip TypeScript 7.0: it ships without a JS API, so typescript-eslint can't run on it. Support is expected from 7.1 (https://github.com/typescript-eslint/typescript-eslint/issues/10940), which will get a PR as normal. Remove this rule then.",
+      "matchPackageNames": ["typescript"],
+      "allowedVersions": "!/^7\\.0\\./"
+    },
+    {
       "description": "Keep GitHub Actions on pinned versions, updated together.",
       "matchManagers": ["github-actions"],
       "groupName": "GitHub Actions"
